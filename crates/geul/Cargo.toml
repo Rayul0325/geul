@@ -1,0 +1,19 @@
+[package]
+name = "geul"
+description = "geul: make and change Korean HWP/HWPX documents from the command line, MCP and a local API"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+geul-edit = { path = "../geul-edit" }
+geul-page = { path = "../geul-page" }
+geul-core = { path = "../geul-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs", "stdio"] }

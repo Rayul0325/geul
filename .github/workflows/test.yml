@@ -1,0 +1,19 @@
+# Started by hand only.
+name: test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo test --release --locked
+      - run: cargo install --locked --path crates/geul
+      - run: |
+          geul doc new a.hwp --steps '[{"do":"table","rows":[["가","나"]]}]'
+          geul doc outline a.hwp
+          geul doc pages a.hwp --out pages
+          ls -l pages

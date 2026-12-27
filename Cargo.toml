@@ -1,0 +1,20 @@
+[workspace]
+members = ["crates/geul-core", "crates/geul-page", "crates/geul-edit", "crates/geul"]
+resolver = "3"
+
+[workspace.package]
+version = "0.2.1"
+edition = "2024"
+rust-version = "1.93.1"
+license = "Apache-2.0"
+repository = "https://github.com/Rayul0325/geul"
+publish = false
+
+[workspace.dependencies]
+# The engine that lays out, draws and saves. One exact version: every other one has to pass the
+# tests here first.
+rhwp = { version = "=0.9.3", default-features = false }
+
+[profile.release]
+lto = "thin"
+strip = "debuginfo"

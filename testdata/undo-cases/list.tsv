@@ -1,0 +1,30 @@
+body-repeat-moved	홍길동	1	이름|0|홍길동
+body-repeat-emptied	홍길동	1	이름|0|홍길동
+body-repeat-deleted	홍길동	1	이름|0|홍길동
+body-untouched	홍길동	0	이름|0|홍길동
+tables-reordered	없음	2	성명|0|없음
+tables-wrong-removed-one-added	홍길동	1	성명|0|홍길동
+inner-rows-reordered	홍길동	1	성명|0|홍길동
+inner-moved	홍길동	1	성명|0|홍길동
+merged-label-row-slid	없음	0	가족|0|없음
+merged-label-inserted-top	홍길동	1	가족|0|홍길동
+moved-cell	홍길동	1	보호자|0|홍길동
+swap	길동	1	성|0|길동	이름|0|홍
+row-added	없음	3	알레르기|0|없음	복용약|0|없음
+row-slid	없음	1	알레르기|0|없음
+rows-swapped	없음	1	알레르기|0|없음
+multi-para	사람	1	내용|0|가\n나
+date-cell-edited	4월	1	날짜|0|2026-03-05
+no-label	사람 글	1	일시|0|3일
+merged-rows-wrong-row-removed	홍길동	1	관계|0|부	성명|0|홍길동
+merged-rows-only-name	본인	1	성명|0|홍길동
+merged-rows-sorted	홍길동	1	관계|0|부	성명|0|홍길동
+title-two-up-table-swap	홍길동	1	성명|0|홍길동
+title-two-up-table-section-out-in	홍길동	1	성명|0|홍길동
+title-two-up-line-swap	홍길동	1	이름|0|홍길동
+title-two-up-line-section-out-in	홍길동	1	이름|0|홍길동
+title-two-up-moved-only	홍길동	1	이름|0|홍길동
+title-two-up-section-out	홍길동	1	이름|0|홍길동
+tables-as-neighbours-swap	홍길동	1	확인자|0|홍길동
+date-moved	3월	1	시작|0|2026-03-05
+clean-merged	홍길동	0	관계|0|부	성명|0|홍길동
